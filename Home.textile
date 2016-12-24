@@ -12,3 +12,4 @@ msg.staffchat.see
 msg.message - MAIN PLUGIN COMMAND DO NOT MESS WITH!!!!!
 msg.help
 msg.user
+msg.vote
