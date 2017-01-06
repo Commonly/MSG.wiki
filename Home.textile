@@ -13,3 +13,9 @@ msg.message - MAIN PLUGIN COMMAND DO NOT MESS WITH!!!!!
 msg.help
 msg.user
 msg.vote
+msg.profanity.*
+msg.profanity.bypass
+msg.profanity.alert
+msg.profanity.lookup
+msg.replacechat
+msg.tab
