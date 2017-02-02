@@ -19,3 +19,9 @@ msg.profanity.alert
 msg.profanity.lookup
 msg.replacechat
 msg.tab
+msg.command-blocking.*
+msg.command-blocking.alert
+msg.command-blocking.bypass
+msg.togglesounds
+msg.staff
+msg.stafflist
